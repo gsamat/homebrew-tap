@@ -1,6 +1,6 @@
 cask "amanu" do
-  version "0.4.24"
-  sha256 "de826bb0bfddad11ff6e6162728addf71c509d3c5953d3f0639978cffb8bea0c"
+  version "0.4.25"
+  sha256 "232d93fc74ac577eaaa50c168cbcd3429317cbe61d401b8100b34de55d2c2dd7"
 
   url "https://github.com/gsamat/amanu/releases/download/v#{version}/amanu-v#{version}-macos-universal.dmg"
   name "Amanu"
